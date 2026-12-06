@@ -63,6 +63,14 @@ Today I own **replenishment and out-of-stock control** for a quick-commerce dark
 - Owns end-to-end replenishment and OOS control for the non-app categories
 - Cut OOS from **over 25% to under 5%** with a dashboard built from scratch
 - Built live dashboards, picklists and Slack alerts used daily by buyers and the warehouse
+- Projects SKU-level demand from run rate, store stock, open POs and pending putaway, and aligns buyers to reorder where stock falls short
+- Tracks every PO from draft to GRN and putaway, with a live view for the warehouse team on what has reached the store and is ready to inward
+- Runs twice-daily store picklists with priority tiers, category caps and per-SKU limits, plus reverse picklists to return excess stock from stores to the warehouse
+- Built a buyer OOS flag sheet with store and warehouse days-of-cover rules, and scheduled Slack alarms for high-value stock-outs
+- Audits PO price and MRP against vendor invoices (about 2,400 SKUs) and reports vendor fill rate and processing time to buyers
+- Built category and sub-category dashboards on impressions and conversion so the category team can see what is trending up or down
+- Built a days-of-inventory view that flagged about ₹1.2 Cr of stock above the 30-day target, mostly in Toys and Hard Goods
+- Ran root-cause analysis on reorder gaps (PO cancellations, draft POs, feed errors) and fixed the reorder projection models
 
 ### 🏢 YouCare Lifestyle: *Data Analyst* (07/2025 – 03/2026)
 - Built and automated Power BI & Excel dashboards for website, Instagram and partner brand performance
